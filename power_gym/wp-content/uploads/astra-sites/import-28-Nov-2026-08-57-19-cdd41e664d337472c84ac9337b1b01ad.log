@@ -1,0 +1,566 @@
+
+[21:00:58 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=7cacb1025d"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=69e47679c4"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=7cacb1025d"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=69e47679c4"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[21:00:59 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads"}
+[21:04:20 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=7cacb1025d"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=69e47679c4"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=7cacb1025d"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=69e47679c4"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[21:04:21 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads"}
+[21:04:25 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=7cacb1025d"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=69e47679c4"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","optional":true,"action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bf1eaf428c"},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","optional":true,"action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=488bd4eef0"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=7cacb1025d"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=69e47679c4"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","optional":true,"action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bf1eaf428c"},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","optional":true,"action":"http:\/\/localhost\/power_gym\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=488bd4eef0"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[21:04:29 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[21:04:29 UTC] [INFO] Started Import Process
+[21:04:29 UTC] [INFO] # System Details: 
+[21:04:29 UTC] [INFO] Debug Mode 		: Disabled
+[21:04:29 UTC] [INFO] Operating System 	: WINNT
+[21:04:29 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+[21:04:29 UTC] [INFO] MySQL version 		: 10.4.32
+[21:04:29 UTC] [INFO] XML Reader 		: Yes
+[21:04:29 UTC] [INFO] PHP Version 		: 8.2.12
+[21:04:29 UTC] [INFO] PHP Max Input Vars 	: 1000
+[21:04:29 UTC] [INFO] PHP Max Post Size 	: 40M
+[21:04:29 UTC] [INFO] PHP Extension GD 	: No
+[21:04:29 UTC] [INFO] PHP Max Execution Time 	: 120
+[21:04:29 UTC] [INFO] Max Upload Size 	: 40 MB
+[21:04:29 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[21:04:29 UTC] [INFO] Timezone 		: 3
+[21:04:29 UTC] [INFO] -----
+[21:04:29 UTC] [INFO] Importing Started! - 21:04:29 UTC
+[21:04:29 UTC] [INFO] ---
+[21:04:29 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[21:04:29 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+[21:04:29 UTC] [INFO] ---
+[21:04:29 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[21:04:29 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:29 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:30 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:30 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:04:30 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:04:30 UTC] [INFO] Plugin install clear directory options returned
+[21:04:42 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:42 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:42 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:04:42 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:44 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:44 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:44 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[21:04:44 UTC] [INFO] Started Import Process
+[21:04:44 UTC] [INFO] # System Details: 
+[21:04:44 UTC] [INFO] Debug Mode 		: Disabled
+[21:04:44 UTC] [INFO] Operating System 	: WINNT
+[21:04:44 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+[21:04:44 UTC] [INFO] MySQL version 		: 10.4.32
+[21:04:44 UTC] [INFO] XML Reader 		: Yes
+[21:04:44 UTC] [INFO] PHP Version 		: 8.2.12
+[21:04:44 UTC] [INFO] PHP Max Input Vars 	: 1000
+[21:04:44 UTC] [INFO] PHP Max Post Size 	: 40M
+[21:04:44 UTC] [INFO] PHP Extension GD 	: No
+[21:04:44 UTC] [INFO] PHP Max Execution Time 	: 120
+[21:04:44 UTC] [INFO] Max Upload Size 	: 40 MB
+[21:04:44 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[21:04:44 UTC] [INFO] Timezone 		: 3
+[21:04:44 UTC] [INFO] -----
+[21:04:44 UTC] [INFO] Importing Started! - 21:04:44 UTC
+[21:04:44 UTC] [INFO] ---
+[21:04:44 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[21:04:44 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+[21:04:44 UTC] [INFO] ---
+[21:04:44 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[21:04:44 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:45 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:46 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:42 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:04:42 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:04:42 UTC] [INFO] Plugin install clear directory options returned
+[21:04:54 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:54 UTC] [INFO] Image subsizes deferral enabled for import
+[21:04:55 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:04:55 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:04:55 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:04:55 UTC] [INFO] Plugin install clear directory options returned
+[21:05:05 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:05 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:05 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:05:06 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:07 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:06 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:05:06 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:05:06 UTC] [INFO] Plugin install clear directory options returned
+[21:05:14 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:14 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:14 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:05:18 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:19 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:18 UTC] [INFO] All required plugins verified successfully.
+[21:05:23 UTC] [INFO] There was an error on website: Uncaught Error
+[21:05:23 UTC] [INFO] Error: Failed opening required 'C:\xampp\htdocs\power_gym\wp-content\plugins\spectra-blocks/classes/class-spectra-blocks-settings.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\power_gym\wp-content\plugins\spectra-blocks\classes\class-spectra-blocks-loader.php:51 Stack trace: #0 C:\xampp\htdocs\power_gym\wp-content\plugins\spectra-blocks\classes\class-spectra-blocks-loader.php(28): Spectra_Blocks_Loader::load_infrastructure() #1 C:\xampp\htdocs\power_gym\wp-includes\class-wp-hook.php(353): Spectra_Blocks_Loader::load_plugin('') #2 C:\xampp\htdocs\power_gym\wp-includes\class-wp-hook.php(377): WP_Hook->apply_filters(NULL, Array) #3 C:\xampp\htdocs\power_gym\wp-includes\plugin.php(523): WP_Hook->do_action(Array) #4 C:\xampp\htdocs\power_gym\wp-settings.php(630): do_action('plugins_loaded') #5 C:\xampp\htdocs\power_gym\wp-config.php(102): require_once('C:\\xampp\\htdocs...') #6 C:\xampp\htdocs\power_gym\wp-load.php(50): require_once('C:\\xampp\\htdocs...') #7 C:\xampp\htdocs\power_gym\wp-admin\admin-ajax.php(22): require_once('C:\\xampp\\htdocs...') #8 {main}
+[21:05:24 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:24 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:15 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:05:15 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:05:15 UTC] [INFO] Plugin install clear directory options returned
+[21:05:26 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:26 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:27 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:27 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:26 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:05:28 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:28 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:28 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:29 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[21:05:29 UTC] [INFO] Started Import Process
+[21:05:29 UTC] [INFO] # System Details: 
+[21:05:29 UTC] [INFO] Debug Mode 		: Disabled
+[21:05:29 UTC] [INFO] Operating System 	: WINNT
+[21:05:29 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+[21:05:29 UTC] [INFO] MySQL version 		: 10.4.32
+[21:05:29 UTC] [INFO] XML Reader 		: Yes
+[21:05:29 UTC] [INFO] PHP Version 		: 8.2.12
+[21:05:29 UTC] [INFO] PHP Max Input Vars 	: 1000
+[21:05:29 UTC] [INFO] PHP Max Post Size 	: 40M
+[21:05:29 UTC] [INFO] PHP Extension GD 	: No
+[21:05:29 UTC] [INFO] PHP Max Execution Time 	: 300
+[21:05:29 UTC] [INFO] Max Upload Size 	: 40 MB
+[21:05:29 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[21:05:29 UTC] [INFO] Timezone 		: 3
+[21:05:29 UTC] [INFO] -----
+[21:05:29 UTC] [INFO] Importing Started! - 21:05:29 UTC
+[21:05:29 UTC] [INFO] ---
+[21:05:29 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[21:05:29 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+[21:05:29 UTC] [INFO] ---
+[21:05:29 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[21:05:29 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:30 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:30 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","optional":true},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","optional":true}],"inactive":[],"notinstalled":[]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","name":"Spectra Blocks"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","optional":true},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","optional":true}],"inactive":[],"notinstalled":[]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[21:05:37 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:39 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:39 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:27 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:05:27 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:05:27 UTC] [INFO] Plugin install clear directory options returned
+[21:05:39 UTC] [INFO] --- 
+[21:05:39 UTC] [INFO] Starting import customizer settings
+[21:05:39 UTC] [INFO] Importing customizer settings | Context: {"settings_count":0}
+[21:05:39 UTC] [INFO] Fetched customizer data from site data | Context: {"settings_count":2}
+[21:05:39 UTC] [INFO] Starting customizer settings import | Context: {"settings_count":2}
+[21:05:39 UTC] [INFO] Validating customizer data keys | Context: {"keys":["astra-settings","custom-css"]}
+[21:05:39 UTC] [INFO] Old customizer data backed up
+[21:05:39 UTC] [SUCCESS] Astra theme settings updated | Context: {"option_key":"astra-settings"}
+[21:05:39 UTC] [SUCCESS] Custom CSS updated | Context: {"option_key":"custom-css"}
+[21:05:39 UTC] [SUCCESS] Customizer settings import completed successfully
+[21:05:39 UTC] [SUCCESS] Customizer settings imported successfully
+[21:05:40 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:40 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:40 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:40 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:05:41 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:42 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:43 UTC] [INFO] --- 
+[21:05:43 UTC] [INFO] Starting XML preparation process
+[21:05:43 UTC] [INFO] Starting XML data preparation | Context: {"wxr_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml"}
+[21:05:43 UTC] [INFO] URL validation passed: Host is allowed | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml","host":"websitedemos.net"}
+[21:05:43 UTC] [INFO] WXR URL validation passed
+[21:05:43 UTC] [INFO] Starting XML file download | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml"}
+[21:05:43 UTC] [INFO] Attempting to download file: https://websitedemos.net/wp-content/uploads/astra-sites/1715/wxr.xml | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml","timeout_seconds":300}
+[21:05:44 UTC] [SUCCESS] File downloaded and sideloaded successfully: https://websitedemos.net/wp-content/uploads/astra-sites/1715/wxr.xml | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml","file_size":308336,"uploaded_file":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr.xml"}
+[21:05:44 UTC] [SUCCESS] XML file downloaded successfully | Context: {"file_path":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr.xml"}
+[21:05:44 UTC] [INFO] Inserting XML file as attachment | Context: {"filename":"wxr.xml"}
+[21:05:44 UTC] [SUCCESS] XML attachment created | Context: {"post_id":8}
+[21:05:44 UTC] [INFO] Generating attachment metadata | Context: {"post_id":8}
+[21:05:44 UTC] [INFO] Parsing XML data from file | Context: {"post_id":8}
+[21:05:44 UTC] [INFO] Starting to parse XML file for import metadata | Context: {"xml_file_path":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr.xml","xml_post_id":8}
+[21:05:44 UTC] [SUCCESS] XML file parsed successfully with import counts | Context: {"xml_file_path":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr.xml","post_count":13,"media_count":30,"author_count":1,"comment_count":0,"term_count":5}
+[21:05:44 UTC] [SUCCESS] XML data preparation completed successfully | Context: {"post_id":8,"has_data":true}
+[21:05:46 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:47 UTC] [INFO] WXR import process started | Context: {"xml_url_provided":false}
+[21:05:47 UTC] [INFO] Starting WXR file import process | Context: {"xml_url":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr.xml","file_size":308336}
+[21:05:47 UTC] [FATAL] Fatal error occurred during WXR import: Class "SureRank\Inc\Sitemap\Utils" not found | Context: {"error_message":"Class \"SureRank\\Inc\\Sitemap\\Utils\" not found","error_code":0,"xml_url":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr.xml"}
+[21:05:48 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:41 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:05:41 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:05:41 UTC] [INFO] Plugin install clear directory options returned
+[21:05:50 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:50 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:51 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:05:51 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:05:51 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:05:51 UTC] [INFO] Plugin install clear directory options returned
+[21:05:58 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:58 UTC] [INFO] Image subsizes deferral enabled for import
+[21:05:58 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:05:59 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:05:59 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:05:59 UTC] [INFO] Plugin install clear directory options returned
+[21:06:10 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:10 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:10 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:06:13 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:15 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:15 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:16 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:16 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:16 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[21:06:16 UTC] [INFO] Started Import Process
+[21:06:16 UTC] [INFO] # System Details: 
+[21:06:16 UTC] [INFO] Debug Mode 		: Disabled
+[21:06:16 UTC] [INFO] Operating System 	: WINNT
+[21:06:16 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+[21:06:16 UTC] [INFO] MySQL version 		: 10.4.32
+[21:06:16 UTC] [INFO] XML Reader 		: Yes
+[21:06:16 UTC] [INFO] PHP Version 		: 8.2.12
+[21:06:16 UTC] [INFO] PHP Max Input Vars 	: 1000
+[21:06:16 UTC] [INFO] PHP Max Post Size 	: 40M
+[21:06:16 UTC] [INFO] PHP Extension GD 	: No
+[21:06:16 UTC] [INFO] PHP Max Execution Time 	: 300
+[21:06:16 UTC] [INFO] Max Upload Size 	: 40 MB
+[21:06:16 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[21:06:16 UTC] [INFO] Timezone 		: 3
+[21:06:16 UTC] [INFO] -----
+[21:06:16 UTC] [INFO] Importing Started! - 21:06:16 UTC
+[21:06:16 UTC] [INFO] ---
+[21:06:16 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[21:06:16 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+[21:06:16 UTC] [INFO] ---
+[21:06:16 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[21:06:17 UTC] [FATAL] There was an error on website: Uncaught Error - Class "SureRank\Inc\API\Onboarding" not found | Context: {"error_type":"Uncaught Error","message":"Class \"SureRank\\Inc\\API\\Onboarding\" not found","file":"C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\inc\\functions\\defaults.php","line":283,"trace":"#0 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\inc\\functions\\settings.php(263): SureRank\\Inc\\Functions\\Defaults->get_global_defaults('')\n#1 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\inc\\functions\\settings.php(68): SureRank\\Inc\\Functions\\Settings::default_values()\n#2 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\inc\\schema\\schemas.php(276): SureRank\\Inc\\Functions\\Settings::get('enable_schemas')\n#3 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\inc\\schema\\schemas.php(50): SureRank\\Inc\\Schema\\Schemas::should_load_schemas()\n#4 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\inc\\traits\\get-instance.php(37): SureRank\\Inc\\Schema\\Schemas->__construct()\n#5 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\loader.php(786): SureRank\\Inc\\Schema\\Schemas::get_instance()\n#6 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\loader.php(676): SureRank\\Loader->load_components(Array)\n#7 C:\\xampp\\htdocs\\power_gym\\wp-content\\plugins\\surerank\\loader.php(169): SureRank\\Loader->load_core_components()\n#8 C:\\xampp\\htdocs\\power_gym\\wp-includes\\class-wp-hook.php(353): SureRank\\Loader->setup('')\n#9 C:\\xampp\\htdocs\\power_gym\\wp-includes\\class-wp-hook.php(377): WP_Hook->apply_filters(NULL, Array)\n#10 C:\\xampp\\htdocs\\power_gym\\wp-includes\\plugin.php(523): WP_Hook->do_action(Array)\n#11 C:\\xampp\\htdocs\\power_gym\\wp-settings.php(779): do_action('init')\n#12 C:\\xampp\\htdocs\\power_gym\\wp-config.php(102): require_once('C:\\\\xampp\\\\htdocs...')\n#13 C:\\xampp\\htdocs\\power_gym\\wp-load.php(50): require_once('C:\\\\xampp\\\\htdocs...')\n#14 C:\\xampp\\htdocs\\power_gym\\wp-admin\\admin-ajax.php(22): require_once('C:\\\\xampp\\\\htdocs...')\n#15 {main}"}
+[21:06:11 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:06:11 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:06:11 UTC] [INFO] Plugin install clear directory options returned
+[21:06:19 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:20 UTC] [INFO] All required plugins verified successfully.
+[21:06:20 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:20 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:20 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:06:21 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:23 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:23 UTC] [INFO] --- 
+[21:06:23 UTC] [INFO] Starting import customizer settings
+[21:06:23 UTC] [INFO] Importing customizer settings | Context: {"settings_count":0}
+[21:06:23 UTC] [INFO] Fetched customizer data from site data | Context: {"settings_count":2}
+[21:06:23 UTC] [INFO] Starting customizer settings import | Context: {"settings_count":2}
+[21:06:23 UTC] [INFO] Validating customizer data keys | Context: {"keys":["astra-settings","custom-css"]}
+[21:06:23 UTC] [INFO] Old customizer data backed up
+[21:06:23 UTC] [SUCCESS] Astra theme settings updated | Context: {"option_key":"astra-settings"}
+[21:06:23 UTC] [SUCCESS] Custom CSS updated | Context: {"option_key":"custom-css"}
+[21:06:23 UTC] [SUCCESS] Customizer settings import completed successfully
+[21:06:23 UTC] [SUCCESS] Customizer settings imported successfully
+[21:06:24 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:26 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:26 UTC] [INFO] --- 
+[21:06:26 UTC] [INFO] Starting XML preparation process
+[21:06:26 UTC] [INFO] Starting XML data preparation | Context: {"wxr_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml"}
+[21:06:26 UTC] [INFO] URL validation passed: Host is allowed | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml","host":"websitedemos.net"}
+[21:06:26 UTC] [INFO] WXR URL validation passed
+[21:06:26 UTC] [INFO] Starting XML file download | Context: {"url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml"}
+[21:06:26 UTC] [INFO] Attempting to download file: https://websitedemos.net/wp-content/uploads/astra-sites/1715/wxr.xml | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml","timeout_seconds":300}
+[21:06:27 UTC] [SUCCESS] File downloaded and sideloaded successfully: https://websitedemos.net/wp-content/uploads/astra-sites/1715/wxr.xml | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/1715\/wxr.xml","file_size":308336,"uploaded_file":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr-1.xml"}
+[21:06:27 UTC] [SUCCESS] XML file downloaded successfully | Context: {"file_path":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr-1.xml"}
+[21:06:27 UTC] [INFO] Inserting XML file as attachment | Context: {"filename":"wxr.xml"}
+[21:06:27 UTC] [SUCCESS] XML attachment created | Context: {"post_id":9}
+[21:06:27 UTC] [INFO] Generating attachment metadata | Context: {"post_id":9}
+[21:06:27 UTC] [INFO] Parsing XML data from file | Context: {"post_id":9}
+[21:06:27 UTC] [INFO] Starting to parse XML file for import metadata | Context: {"xml_file_path":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr-1.xml","xml_post_id":9}
+[21:06:27 UTC] [SUCCESS] XML file parsed successfully with import counts | Context: {"xml_file_path":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr-1.xml","post_count":13,"media_count":30,"author_count":1,"comment_count":0,"term_count":5}
+[21:06:27 UTC] [SUCCESS] XML data preparation completed successfully | Context: {"post_id":9,"has_data":true}
+[21:06:21 UTC] [INFO] Checking if plugin directory clearing is needed
+[21:06:21 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[21:06:21 UTC] [INFO] Plugin install clear directory options returned
+[21:06:28 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:28 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:28 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:28 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[21:06:28 UTC] [INFO] WXR import process started | Context: {"xml_url_provided":false}
+[21:06:28 UTC] [INFO] Starting WXR file import process | Context: {"xml_url":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr-1.xml","file_size":308336}
+[21:06:40 UTC] [SUCCESS] Post imported successfully: ID 98, Type: custom_css, Original ID: 7 | Context: {"post_id":98,"post_type":"custom_css","original_id":7,"post_title":"astra"}
+[21:06:46 UTC] [SUCCESS] Post imported successfully: ID 100, Type: page, Original ID: 100 | Context: {"post_id":100,"post_type":"page","original_id":100,"post_title":"Home"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 168, Type: nav_menu_item, Original ID: 168 | Context: {"post_id":168,"post_type":"nav_menu_item","original_id":168,"post_title":"Home"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 169, Type: nav_menu_item, Original ID: 169 | Context: {"post_id":169,"post_type":"nav_menu_item","original_id":169,"post_title":"About Me"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 170, Type: nav_menu_item, Original ID: 170 | Context: {"post_id":170,"post_type":"nav_menu_item","original_id":170,"post_title":"Training"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 171, Type: nav_menu_item, Original ID: 171 | Context: {"post_id":171,"post_type":"nav_menu_item","original_id":171,"post_title":"Rates"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 172, Type: nav_menu_item, Original ID: 172 | Context: {"post_id":172,"post_type":"nav_menu_item","original_id":172,"post_title":"Clients"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 173, Type: nav_menu_item, Original ID: 173 | Context: {"post_id":173,"post_type":"nav_menu_item","original_id":173,"post_title":"Testimonials"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 174, Type: nav_menu_item, Original ID: 174 | Context: {"post_id":174,"post_type":"nav_menu_item","original_id":174,"post_title":"Gallery"}
+[21:06:50 UTC] [SUCCESS] Post imported successfully: ID 175, Type: nav_menu_item, Original ID: 175 | Context: {"post_id":175,"post_type":"nav_menu_item","original_id":175,"post_title":"Contact"}
+[21:06:53 UTC] [SUCCESS] Post imported successfully: ID 180, Type: wp_global_styles, Original ID: 180 | Context: {"post_id":180,"post_type":"wp_global_styles","original_id":180,"post_title":"Custom Styles"}
+[21:06:54 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:54 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:53 UTC] [SUCCESS] Post imported successfully: ID 1106, Type: sureforms_form, Original ID: 1106 | Context: {"post_id":1106,"post_type":"sureforms_form","original_id":1106,"post_title":"Simple Contact Form"}
+[21:06:53 UTC] [SUCCESS] Post imported successfully: ID 1111, Type: wp_global_styles, Original ID: 1111 | Context: {"post_id":1111,"post_type":"wp_global_styles","original_id":1111,"post_title":"Custom Styles"}
+[21:06:53 UTC] [SUCCESS] WXR import completed successfully | Context: {"xml_url":"C:\\xampp\\htdocs\\power_gym\/wp-content\/uploads\/2026\/11\/wxr-1.xml"}
+[21:06:54 UTC] [INFO] --- 
+[21:06:54 UTC] [INFO] Starting import options
+[21:06:54 UTC] [INFO] Importing site options | Context: {"options":[]}
+[21:06:54 UTC] [INFO] Starting site options import | Context: {"options_count":62}
+[21:06:54 UTC] [INFO] Old site options backed up
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_attributes"}
+[21:06:54 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_attributes"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_cat_list"}
+[21:06:54 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_cat_list"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_product_cat"}
+[21:06:54 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_product_cat"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"custom_logo"}
+[21:06:54 UTC] [INFO] Importing custom logo | Context: {"logo_id":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png"}
+[21:06:54 UTC] [INFO] Starting logo insertion process | Context: {"url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png"}
+[21:06:54 UTC] [INFO] Starting image download process | Context: {"url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png","sha1":"a6b99de8511f1192dcede199d5f2b3171dc14703"}
+[21:06:54 UTC] [INFO] Looking up image in database by SHA1 hash | Context: {"url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png","sha1":"a6b99de8511f1192dcede199d5f2b3171dc14703"}
+[21:06:54 UTC] [SUCCESS] Existing image found in database | Context: {"url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png","attachment_id":"22","attachment_url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-regular-free-img.png"}
+[21:06:54 UTC] [SUCCESS] Image already imported, using existing attachment | Context: {"url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png","attachment_id":"22"}
+[21:06:54 UTC] [SUCCESS] Logo inserted successfully and set as custom logo | Context: {"url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png","attachment_id":"22","logo_url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-regular-free-img.png"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"nav_menu_locations"}
+[21:06:54 UTC] [INFO] Setting navigation menu locations | Context: {"menu_count":1}
+[21:06:54 UTC] [INFO] Starting navigation menu location mapping | Context: {"total_locations":1}
+[21:06:54 UTC] [INFO] Menu location mapped successfully | Context: {"location":"primary","slug":"menu","menu_id":3}
+[21:06:54 UTC] [SUCCESS] Navigation menu location mapping completed | Context: {"successful_mappings":1,"failed_locations":[],"total_locations":1}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"show_on_front"}
+[21:06:54 UTC] [INFO] Updating standard option | Context: {"option_name":"show_on_front"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"page_on_front"}
+[21:06:54 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_on_front","option_value":"Home"}
+[21:06:54 UTC] [INFO] Looking up page by title for option update | Context: {"option_name":"page_on_front","option_value":"Home"}
+[21:06:54 UTC] [SUCCESS] Page ID updated successfully in options | Context: {"option_name":"page_on_front","page_title":"Home","page_id":100}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"page_for_posts"}
+[21:06:54 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_for_posts","option_value":""}
+[21:06:54 UTC] [WARNING] Empty option value provided, skipping page ID update | Context: {"option_name":"page_for_posts"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_icons"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_modules"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_post_types"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_color_presets"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_services"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_settings"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_user_access"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"_fl_builder_enabled_templates"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_container_width"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_cpt_support"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_css_print_method"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_default_generic_fonts"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_disable_color_schemes"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_disable_typography_schemes"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_editor_break_lines"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_exclude_user_roles"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_global_image_lightbox"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_page_title_selector"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_color"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_color-picker]"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_scheme_typography"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_space_between_widgets"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_stretched_section_container"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_load_fa4_shim"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_active_kit"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_experiment-container"}
+[21:06:54 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"elementor_install_history"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_shop_page_title"}
+[21:06:54 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_shop_page_title"}
+[21:06:54 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_cart_page_title"}
+[21:06:54 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_cart_page_title"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_checkout_page_title"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_checkout_page_title"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_myaccount_page_title"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_myaccount_page_title"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_edit_address_page_title"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_edit_address_page_title"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_view_order_page_title"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_view_order_page_title"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_change_password_page_title"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_change_password_page_title"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"woocommerce_logout_page_title"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"woocommerce_logout_page_title"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_guest_checkout"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_checkout_login_reminder"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_signup_and_login_from_checkout"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_enable_myaccount_registration"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"woocommerce_registration_generate_username"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"edd_settings"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"wpforms_settings"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"wpforms_settings"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"learndash_settings_theme_ld30"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"learndash_settings_courses_themes"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_general_settings_options"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"get_default_dynamic_block_option"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_default_dynamic_block_option"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_email_summary_settings_options"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"srfm_security_settings_options"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_global"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_shop"}
+[21:06:55 UTC] [INFO] Option value is null, skipping | Context: {"option_name":"cfvsw_style"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"astra-color-palettes"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-color-palettes"}
+[21:06:55 UTC] [INFO] Processing option | Context: {"option_name":"astra-typography-presets"}
+[21:06:55 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-typography-presets"}
+[21:06:55 UTC] [INFO] Running st_importer_import_site_options action
+[21:06:55 UTC] [SUCCESS] Classic templates WooCommerce options import completed successfully
+[21:06:55 UTC] [SUCCESS] Site options import completed successfully | Context: {"processed_count":19,"skipped_count":43,"total_count":62}
+[21:06:55 UTC] [SUCCESS] Site options Imported!
+[21:06:55 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:55 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:56 UTC] [INFO] --- 
+[21:06:56 UTC] [INFO] Starting import widgets
+[21:06:56 UTC] [INFO] Importing widgets
+[21:06:56 UTC] [INFO] Starting widgets import
+[21:06:56 UTC] [INFO] Processing widget data | Context: {"data_type":"string","widgets_data_type":"string"}
+[21:06:56 UTC] [INFO] Parsing widget data from JSON string
+[21:06:56 UTC] [INFO] Importing widget data via ST_Widget_Importer
+[21:06:56 UTC] [INFO] Starting widget import process
+[21:06:56 UTC] [INFO] Checking available widgets | Context: {"widget_control_count":22}
+[21:06:56 UTC] [INFO] Widget availability check completed | Context: {"available_widget_count":18,"available_widgets":["pages","calendar","archives","media_audio","media_image","media_gallery","media_video","meta","search","text","categories","recent-posts","recent-comments","rss","tag_cloud","nav_menu","custom_html","block"]}
+[21:06:56 UTC] [INFO] Loaded widget configuration | Context: {"available_widget_types":18,"sidebar_count":3}
+[21:06:56 UTC] [INFO] Processing sidebars from import data | Context: {"sidebar_count_in_data":1}
+[21:06:56 UTC] [INFO] Processing sidebar: sidebar-1 | Context: {"sidebar_name":"Ana kenar \u00e7ubu\u011fu","widget_count":5,"availability":"available"}
+[21:06:56 UTC] [INFO] Processing widget: block-2 | Context: {"widget_type":"block","instance_id":"2","sidebar_id":"sidebar-1"}
+[21:06:56 UTC] [WARNING] Duplicate widget skipped: block-2 | Context: {"widget_type":"block","existing_instance_id":"block-2","sidebar_id":"sidebar-1"}
+[21:06:56 UTC] [INFO] Processing widget: block-3 | Context: {"widget_type":"block","instance_id":"3","sidebar_id":"sidebar-1"}
+[21:06:56 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":7,"update_result":true}
+[21:06:56 UTC] [SUCCESS] Widget imported successfully: block-7 | Context: {"widget_type":"block","new_instance_id":"block-7","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[21:06:56 UTC] [INFO] Processing widget: block-4 | Context: {"widget_type":"block","instance_id":"4","sidebar_id":"sidebar-1"}
+[21:06:56 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":8,"update_result":true}
+[21:06:56 UTC] [SUCCESS] Widget imported successfully: block-8 | Context: {"widget_type":"block","new_instance_id":"block-8","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[21:06:56 UTC] [INFO] Processing widget: block-5 | Context: {"widget_type":"block","instance_id":"5","sidebar_id":"sidebar-1"}
+[21:06:56 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":9,"update_result":true}
+[21:06:56 UTC] [SUCCESS] Widget imported successfully: block-9 | Context: {"widget_type":"block","new_instance_id":"block-9","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[21:06:56 UTC] [INFO] Processing widget: block-6 | Context: {"widget_type":"block","instance_id":"6","sidebar_id":"sidebar-1"}
+[21:06:56 UTC] [INFO] Widget data formatted and saved: block | Context: {"widget_type":"block","instance_count":10,"update_result":true}
+[21:06:56 UTC] [SUCCESS] Widget imported successfully: block-10 | Context: {"widget_type":"block","new_instance_id":"block-10","sidebar_id":"sidebar-1","widget_title":"No Title"}
+[21:06:56 UTC] [INFO] Widget import process completed | Context: {"total_sidebars_processed":1,"successful_imports":4,"warnings":1,"errors":0,"total_widgets_processed":5}
+[21:06:56 UTC] [INFO] Retrieving current sidebars and widgets
+[21:06:56 UTC] [INFO] Backing up old widgets data | Context: {"sidebars_count":9}
+[21:06:56 UTC] [SUCCESS] Widgets import completed successfully
+[21:06:56 UTC] [SUCCESS] Widget Imported!
+[21:06:57 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:58 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:57 UTC] [INFO] --- 
+[21:06:57 UTC] [INFO] Setting site data: site-colors
+[21:06:59 UTC] [INFO] Image subsizes deferral enabled for import
+[21:06:59 UTC] [INFO] --- 
+[21:06:59 UTC] [INFO] Setting site data: site-typography
+[21:07:00 UTC] [INFO] Image subsizes deferral enabled for import
+[21:07:02 UTC] [INFO] Gutenberg batch processing started
+[21:07:00 UTC] [INFO] --- 
+[21:07:00 UTC] [INFO] Starting import end process
+[21:07:00 UTC] [INFO] Finalizing import process
+[21:07:00 UTC] [INFO] Setting permalink structure to post name
+[21:07:00 UTC] [INFO] Executing import complete actions
+[21:07:01 UTC] [INFO] Batch processing started
+[21:07:01 UTC] [INFO] Batch processing queue created | Context: {"total_classes":8,"attachment_count":29,"has_images":true}
+[21:07:02 UTC] [INFO] Batch processing queue dispatched to background
+[21:07:02 UTC] [INFO] Batch Process Started..
+[21:07:02 UTC] [INFO] Starter Templates - Importing Images for Blog name 'POWER GYM' (1)
+[21:07:03 UTC] [SUCCESS] Import completed successfully!
+[21:07:02 UTC] [INFO] Gutenberg posts retrieved for processing | Context: {"post_count":3,"post_types":"page, post, wp_block, wp_template, wp_navigation, wp_template_part, wp_global_styles, sc_form, spectra-popup, suredonation_cmpgn, suredonation_form, sfwd-courses, sfwd-lessons, sfwd-topic, sfwd-quiz, sfwd-certificates, sfwd-assignment"}
+[21:07:02 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":180}
+[21:07:02 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":180}
+[21:07:02 UTC] [INFO] Starting link extraction and replacement process
+[21:07:02 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[21:07:02 UTC] [INFO] No links found in content, skipping replacement
+[21:07:02 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":180}
+[21:07:02 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":180}
+[21:07:02 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":1111}
+[21:07:02 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":1111}
+[21:07:02 UTC] [INFO] Starting link extraction and replacement process
+[21:07:02 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[21:07:02 UTC] [INFO] No links found in content, skipping replacement
+[21:07:02 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":1111}
+[21:07:02 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":1111}
+[21:07:02 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":100}
+[21:07:02 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":100}
+[21:07:03 UTC] [INFO] Starting link extraction and replacement process
+[21:07:03 UTC] [INFO] Links discovered in content | Context: {"total_links":17}
+[21:07:03 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":17}
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/bg-01-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 20), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/pattern-01-free-img.png
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 60), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/about-01-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 93), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/bg-02-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 55), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/bg-05-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 52), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/clients-01-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 94), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/clients-02-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 95), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/clients-03-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 96), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/clients-04-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 97), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/bg-06-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 51), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/gallery-06-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 104), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/gallery-05-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 103), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/gallery-04-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 102), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/gallery-03-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 101), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/gallery-02-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 99), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/gallery-07-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 105), skipping download
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/bg-04-free-img.jpg
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 53), skipping download
+[21:07:03 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":17}
+[21:07:03 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":17}
+[21:07:03 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":100}
+[21:07:03 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":100}
+[21:07:03 UTC] [SUCCESS] Gutenberg batch processing completed successfully | Context: {"posts_processed":3}
+[21:07:03 UTC] [INFO] Elementor batch processing started
+[21:07:03 UTC] [INFO] Elementor posts retrieved for processing | Context: {"post_count":3,"post_types":"page, post, wp_block, wp_template, wp_navigation, wp_template_part, wp_global_styles, sc_form"}
+[21:07:03 UTC] [INFO] Processing Elementor post | Context: {"post_id":180}
+[21:07:03 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":180,"has_version":false,"has_data":false}
+[21:07:03 UTC] [INFO] Processing Elementor post | Context: {"post_id":1111}
+[21:07:03 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":1111,"has_version":false,"has_data":false}
+[21:07:03 UTC] [INFO] Processing Elementor post | Context: {"post_id":100}
+[21:07:03 UTC] [INFO] Skipping post - not an Elementor page or missing data | Context: {"post_id":100,"has_version":false,"has_data":false}
+[21:07:03 UTC] [SUCCESS] Elementor batch processing completed successfully | Context: {"posts_processed":3}
+[21:07:03 UTC] [INFO] Misc batch processing started
+[21:07:03 UTC] [INFO] Misc batch processing skipped (not AI template)
+[21:07:03 UTC] [INFO] Customizer image download batch processing started
+[21:07:03 UTC] [INFO] Starting customizer image processing | Context: {"customizer_options_count":2220}
+[21:07:03 UTC] [INFO] Processing customizer image | Context: {"original_url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-retina-free-img.png"}
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/logo-01-retina-free-img.png
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 23), skipping download
+[21:07:03 UTC] [SUCCESS] Customizer image processed successfully | Context: {"original_url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-retina-free-img.png","downloaded_url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-retina-free-img.png","image_data":{"id":"23","url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-retina-free-img.png"}}
+[21:07:03 UTC] [INFO] Processing customizer image | Context: {"original_url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png"}
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/logo-01-regular-free-img.png
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 22), skipping download
+[21:07:03 UTC] [SUCCESS] Customizer image processed successfully | Context: {"original_url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-regular-free-img.png","downloaded_url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-regular-free-img.png","image_data":{"id":"22","url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-regular-free-img.png"}}
+[21:07:03 UTC] [INFO] Processing customizer image | Context: {"original_url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-retina-free-img.png"}
+[21:07:03 UTC] [INFO] Starting image import for URL: https://websitedemos.net/fitness-trainer-10/wp-content/uploads/sites/1715/2019/04/logo-01-retina-free-img.png
+[21:07:03 UTC] [INFO] Image already exists in media library (ID: 23), skipping download
+[21:07:03 UTC] [SUCCESS] Customizer image processed successfully | Context: {"original_url":"https:\/\/websitedemos.net\/fitness-trainer-10\/wp-content\/uploads\/sites\/1715\/2019\/04\/logo-01-retina-free-img.png","downloaded_url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-retina-free-img.png","image_data":{"id":"23","url":"http:\/\/localhost\/power_gym\/wp-content\/uploads\/2019\/04\/logo-01-retina-free-img.png"}}
+[21:07:03 UTC] [SUCCESS] Customizer image download completed | Context: {"options_processed":2220,"images_processed_successfully":3,"images_failed":0,"total_images_attempted":3}
+[21:07:03 UTC] [SUCCESS] Customizer batch import method completed
+[21:07:03 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":29,"offset":10,"chunk_size":10}
+[21:07:03 UTC] [INFO] Processing CE image batch | Context: {"batch_size":10,"offset":10}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":54,"file":"bg-03-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":55,"file":"bg-02-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":60,"file":"pattern-01-free-img.png"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":62,"file":"bg-heading-02-free-img.png"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":93,"file":"about-01-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":94,"file":"clients-01-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":95,"file":"clients-02-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":96,"file":"clients-03-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":97,"file":"clients-04-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":99,"file":"gallery-02-free-img.jpg"}
+[21:07:03 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":10,"errors":0,"new_offset":20}
+[21:07:03 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":29,"offset":20,"chunk_size":10}
+[21:07:03 UTC] [INFO] Processing CE image batch | Context: {"batch_size":9,"offset":20}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":101,"file":"gallery-03-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":102,"file":"gallery-04-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":103,"file":"gallery-05-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":104,"file":"gallery-06-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":105,"file":"gallery-07-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":166,"file":"demo-screenshot-free-img.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":441,"file":"cropped-favicon-free-img-1.png"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1075,"file":"demo-screenshot.jpg"}
+[21:07:03 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":1109,"file":"default.png"}
+[21:07:03 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":9,"errors":0,"new_offset":30}
+[21:07:03 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":29,"offset":30,"chunk_size":10}
+[21:07:03 UTC] [INFO] Processing CE image batch | Context: {"batch_size":0,"offset":30}
+[21:07:03 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":0,"errors":0,"new_offset":40}
+[21:07:04 UTC] [INFO] ---- Processing Images from Widgets -----
+[21:07:04 UTC] [INFO] ---- Processing batch process for Customizer start ----
+[21:07:04 UTC] [INFO] Starting image import for URL: http://localhost/power_gym/wp-content/uploads/2019/04/logo-01-retina-free-img.png
+[21:07:04 UTC] [WARNING] Invalid image URL provided: http://localhost/power_gym/wp-content/uploads/2019/04/logo-01-retina-free-img.png
+[21:07:04 UTC] [INFO] Starting image import for URL: http://localhost/power_gym/wp-content/uploads/2019/04/logo-01-regular-free-img.png
+[21:07:04 UTC] [WARNING] Invalid image URL provided: http://localhost/power_gym/wp-content/uploads/2019/04/logo-01-regular-free-img.png
+[21:07:04 UTC] [INFO] Starting image import for URL: http://localhost/power_gym/wp-content/uploads/2019/04/logo-01-retina-free-img.png
+[21:07:04 UTC] [WARNING] Invalid image URL provided: http://localhost/power_gym/wp-content/uploads/2019/04/logo-01-retina-free-img.png
+[21:07:04 UTC] [INFO] ---- Processing batch process for Customizer done ----
+[21:07:07 UTC] [INFO] Import process completed. Cleaning up log file option.
